@@ -1,5 +1,3 @@
-# Bakery-Management-System
-
 # ❤️ HeartSense AI
 
 HeartSense AI is a machine learning-based Heart Disease Prediction System developed using Python, Streamlit, and Random Forest.
